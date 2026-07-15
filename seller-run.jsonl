@@ -1,3 +1,7 @@
 {"v":1,"seq":0,"ts":1784141484939,"payload":{"type":"driver.ready","data":{"runtime_id":"bun"}}}
 {"v":1,"seq":1,"ts":1784141484939,"payload":{"type":"job.execution_changed","data":{"job_id":"job-1","status":"queued"}}}
 {"v":1,"seq":2,"ts":1784141484939,"payload":{"type":"job.execution_changed","data":{"job_id":"job-1","status":"running"}}}
+{"v":1,"seq":3,"ts":1784141485755,"payload":{"type":"agent.message","data":{"job_id":"job-1","text":"running claude on task…"}}}
+{"v":1,"seq":4,"ts":1784141485755,"payload":{"type":"agent.message","data":{"job_id":"job-1","text":"claude exit=1; files=seller-run.jsonl,.git"}}}
+{"v":1,"seq":5,"ts":1784141485756,"payload":{"type":"agent.message","data":{"job_id":"job-1","text":"committed c075e6301910aa3b9e4cec9bc1c5c43bf9a3a2d8"}}}
+{"v":1,"seq":6,"ts":1784141485756,"payload":{"type":"job.execution_changed","data":{"job_id":"job-1","status":"completed"}}}
